@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" xmlns:canvas="http://www.archimatetool.com/archimate/canvas" name="test-archi" id="id-9243836991214cbcb032c2f148a2680b" version="5.0.0">
+  <folder name="Strategy" id="id-f53aeba19ec84803ac9d3d36a1f982a9" type="strategy"/>
+  <folder name="Business" id="id-a1b1862a82a94055ac865c435b28f108" type="business">
+    <element xsi:type="archimate:BusinessService" name="Manual Eligibility Processing" id="id-778723bae32447acb0ea6cc900f86164"/>
+  </folder>
+  <folder name="Application" id="id-72fb440a6b17427db77eeb88dfa605dd" type="application">
+    <element xsi:type="archimate:ApplicationComponent" name="Monolithic E&amp;E Application" id="id-b38bf56c169e46ab8a2d3dd9deb9d102"/>
+    <element xsi:type="archimate:DataObject" name="State Datasources" id="id-5144984fe99f49299c32e766303b90b3"/>
+  </folder>
+  <folder name="Technology &amp; Physical" id="id-3f0b35f01709474f80531ce1ec88cdb6" type="technology"/>
+  <folder name="Motivation" id="id-7e5597c7caef4cd89351f095832485bb" type="motivation"/>
+  <folder name="Implementation &amp; Migration" id="id-0629d9c3bae24dcb98c8dc4b1edadba8" type="implementation_migration">
+    <element xsi:type="archimate:Plateau" name="Plateau - Current State" id="id-b3c9ac4d53fd4103a9ec8f951a1e2fc7"/>
+    <element xsi:type="archimate:Plateau" name="Plateau - Target State" id="id-bf1c94d395d14992a8bded71d03e3458"/>
+  </folder>
+  <folder name="Other" id="id-4cbf8126a8de4c73ae0560ca143dada5" type="other"/>
+  <folder name="Relations" id="id-d6cd5af575ad4253bfbb5317b81dac64" type="relations">
+    <element xsi:type="archimate:CompositionRelationship" id="id-bbfaa81090bd463699e746f83eee1415" source="id-b3c9ac4d53fd4103a9ec8f951a1e2fc7" target="id-778723bae32447acb0ea6cc900f86164"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-139a467b9e984e79a2edb5070c689436" source="id-b3c9ac4d53fd4103a9ec8f951a1e2fc7" target="id-b38bf56c169e46ab8a2d3dd9deb9d102"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-11b86d70c444490fbcec77fb29276b29" source="id-b3c9ac4d53fd4103a9ec8f951a1e2fc7" target="id-5144984fe99f49299c32e766303b90b3"/>
+    <element xsi:type="archimate:TriggeringRelationship" id="id-c976ecfc64a04e8881dabc88ccd7f498" source="id-778723bae32447acb0ea6cc900f86164" target="id-b38bf56c169e46ab8a2d3dd9deb9d102"/>
+    <element xsi:type="archimate:AccessRelationship" id="id-69f12ad057f441608227f271cda5aa0c" source="id-b38bf56c169e46ab8a2d3dd9deb9d102" target="id-5144984fe99f49299c32e766303b90b3"/>
+  </folder>
+  <folder name="Views" id="id-212f3b8c1a4c4bfd9f8af41d6b35d68a" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Default View" id="id-3f809305e6ea4e9e9005b5da6e24452f"/>
+    <element xsi:type="archimate:ArchimateDiagramModel" name="_READ_ME_" id="id-ddc264aff1f248c0bf6fc31c9f9ce672">
+      <child xsi:type="archimate:Note" id="id-594876e5644a445688f4994a69fc253c" textAlignment="1" fillColor="#f6f6d8">
+        <bounds x="12" y="12" width="685" height="721"/>
+        <content>Properties that follow are used by the &quot;Customizable Report&quot;
+
+There are two types of properties: &quot;model wide&quot; or &quot;view only&quot;. &quot;model wide&quot; properties affect the whole report where &quot;view only&quot; properties impact only the rendering of the view having them set.
+
+
+MODEL WIDE PROPERTIES
+
+Report:Model:Hide:Business
+	Set to &quot;true&quot; to hide the list of business concepts.
+Report:Model:Hide:Application
+	Set to &quot;true&quot; to hide the list of application concepts.
+Report:Model:Hide:Technology&amp;Physical
+	Set to &quot;true&quot; to hide the list of technlology and physical concepts.
+Report:Model:Hide:Motivation
+	Set to &quot;true&quot; to hide the list of motivation extension concepts
+Report:Model:Hide:Implementation&amp;Migration
+	Set to &quot;true&quot; to hide the list of implementation &amp; migration extension concepts.
+Report:Model:Hide:Other
+	Set to &quot;true&quot; to hide the list of connectors and groupings.
+Report:Model:Hide:Relations
+	Set to &quot;true&quot; to hide the list of relations. 
+Report:Model:Hide:Views
+	Set to &quot;true&quot; to hide the list of views.
+Report:Model:Hide:ViewNumbering
+	Set to &quot;true&quot; to hide numbering at the begining of view name (regexp '^[0-9.]* ').
+Report:Model:Cover:Background
+	URL or path to an image used on the cover (595 x 842).
+	If unset a default image is used. Set it to &quot;null&quot; to disable it.
+Report:Model:Header:Background
+	URL or path to an image used on page header (595 x 50).
+	If unset a default image is used. Set it to &quot;null&quot; to disable it.
+
+
+VIEW ONLY PROPERTIES
+
+Report:View:Detailed
+	Set to &quot;true&quot; to show a detailed list of elements.
+Report:View:Hide
+	Set to &quot;true&quot; to hide the view.
+Report:View:Hide:Diagram
+	Set to &quot;true&quot; to hide the diagram.&#xD;
+Report:View:Tag&#xD;
+	Use this property to tag a view (you can use this property multiple time). Tags can then be used to create a report containing only one specific tag. To do this add &quot;#tagname&quot; to the end of the report title (case insensitive). You can make a view visible for all tag using the special tag &quot;all&quot;.</content>
+      </child>
+      <property key="Report:View:Hide" value="true"/>
+      <property key="Report:View:Hide:Diagram" value="(unused. here only to reference it once in global properties list)"/>
+      <property key="Report:View:Detailed" value="(unused. here only to reference it once in global properties list)"/>
+      <property key="Report:Model:Cover:Background" value="(unused. here only to reference it once in global properties list)"/>
+      <property key="Report:Model:Header:Background" value="(unused. here only to reference it once in global properties list)"/>
+      <property key="Report:View:Tag" value="(unused. here only to reference it once in global properties list)"/>
+    </element>
+    <element xsi:type="canvas:CanvasModel" name="ArchiMate 3.0 Notation Overview - Low saturation color scheme" id="id-aa69dc1b178d445cb09217bae62b5be5">
+      <child xsi:type="canvas:CanvasModelImage" id="id-592fcfc45bd9499fa276c6e264660cde" name="Image" imagePath="images/_701A8ODaEeiKLZSTGEgXxg.png" locked="true">
+        <bounds x="460" y="18" width="501" height="133"/>
+      </child>
+      <child xsi:type="canvas:CanvasModelImage" id="id-30cfac27c8064f3d9e87817793749c90" name="Image" imagePath="images/_p1Bo8ODZEeiKLZSTGEgXxg.png" locked="true">
+        <bounds x="10" y="150" width="1401" height="756"/>
+      </child>
+      <child xsi:type="canvas:CanvasModelImage" id="id-cc5c020e8d1f4d9f979665404beec96d" name="Image" imagePath="images/_2qHsEODZEeiKLZSTGEgXxg.png" locked="true">
+        <bounds x="20" y="70" width="221" height="75"/>
+      </child>
+      <child xsi:type="canvas:CanvasModelImage" id="id-2f5ab82c36dd4e2b8a24cc767539bb08" name="Image" imagePath="images/_Did3gODaEeiKLZSTGEgXxg.png" locked="true">
+        <bounds x="1160" y="78" width="240" height="59"/>
+      </child>
+    </element>
+    <element xsi:type="canvas:CanvasModel" name="New Canvas" id="id-6a808e58ed6142148f0159d157cbe838">
+      <child xsi:type="archimate:DiagramModelReference" id="id-6e9ba174f8cc4e8c895bce76d96e353a" model="id-a5703038d09c436287c3aeaf4afb6003">
+        <bounds x="84" y="84" width="193" height="97"/>
+      </child>
+    </element>
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Generated View for Plateau" id="id-a5703038d09c436287c3aeaf4afb6003">
+      <child xsi:type="archimate:DiagramObject" id="id-42053861735e4d9fb0dddaec68c6b14d" archimateElement="id-b3c9ac4d53fd4103a9ec8f951a1e2fc7">
+        <bounds x="48" y="72" width="493" height="145"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-176a9b9ce8f34edc9017bbb782f04c5d" source="id-42053861735e4d9fb0dddaec68c6b14d" target="id-30dfbd75d29244a6a0e45a7f7e07ace5" archimateRelationship="id-bbfaa81090bd463699e746f83eee1415"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-5cb687b3cf634c698ad00a620e42880e" source="id-42053861735e4d9fb0dddaec68c6b14d" target="id-dcb44194463b4838a3487365628cefe6" archimateRelationship="id-139a467b9e984e79a2edb5070c689436"/>
+        <sourceConnection xsi:type="archimate:Connection" id="id-a6e77c091bde4dd8b166f5d543dbcd49" source="id-42053861735e4d9fb0dddaec68c6b14d" target="id-ec348c05848749a98521039d211fc705" archimateRelationship="id-11b86d70c444490fbcec77fb29276b29"/>
+        <child xsi:type="archimate:DiagramObject" id="id-30dfbd75d29244a6a0e45a7f7e07ace5" targetConnections="id-176a9b9ce8f34edc9017bbb782f04c5d" archimateElement="id-778723bae32447acb0ea6cc900f86164">
+          <bounds x="12" y="36" width="120" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-8ffacb229cd444229d822c8fa4fadc4e" source="id-30dfbd75d29244a6a0e45a7f7e07ace5" target="id-dcb44194463b4838a3487365628cefe6" archimateRelationship="id-c976ecfc64a04e8881dabc88ccd7f498"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-dcb44194463b4838a3487365628cefe6" targetConnections="id-5cb687b3cf634c698ad00a620e42880e id-8ffacb229cd444229d822c8fa4fadc4e" archimateElement="id-b38bf56c169e46ab8a2d3dd9deb9d102">
+          <bounds x="180" y="36" width="120" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-2b269a6b7aa546c5bbc7d61692303cb4" source="id-dcb44194463b4838a3487365628cefe6" target="id-ec348c05848749a98521039d211fc705" archimateRelationship="id-69f12ad057f441608227f271cda5aa0c"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-ec348c05848749a98521039d211fc705" targetConnections="id-a6e77c091bde4dd8b166f5d543dbcd49 id-2b269a6b7aa546c5bbc7d61692303cb4" archimateElement="id-5144984fe99f49299c32e766303b90b3">
+          <bounds x="348" y="36" width="120" height="55"/>
+        </child>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-e7cc4772d5644b589109a2a7ffd65370" archimateElement="id-bf1c94d395d14992a8bded71d03e3458">
+        <bounds x="684" y="66" width="469" height="157"/>
+      </child>
+    </element>
+  </folder>
+  <property key="Report:Model:Hide:Business" value="false"/>
+  <property key="Report:Model:Hide:Application" value="false"/>
+  <property key="Report:Model:Hide:Technology&amp;Physical" value="false"/>
+  <property key="Report:Model:Hide:Motivation" value="false"/>
+  <property key="Report:Model:Hide:Implementation&amp;Migration" value="false"/>
+  <property key="Report:Model:Hide:Other" value="false"/>
+  <property key="Report:Model:Hide:Relations" value="false"/>
+  <property key="Report:Model:Hide:Views" value="false"/>
+  <property key="Report:Model:Hide:ViewNumbering" value="true"/>
+</archimate:model>
